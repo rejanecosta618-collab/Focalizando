@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Instagram — Entrar ou Cadastrar-se</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="auth-container">
+    <div class="auth-box" id="registerBox">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Instagram_logo.svg" class="logo">
+      <p class="subtitle">Cadastre-se para ver fotos e vídeos dos seus amigos.</p>
+      <input type="text" id="regUser" placeholder="Nome de usuário">
+      <input type="password" id="regPass" placeholder="Senha">
+      <button id="registerBtn">Cadastrar-se</button>
+      <p>Já tem uma conta? <span class="link" id="goLogin">Entrar</span></p>
+    </div>
+
+    <div class="auth-box hidden" id="loginBox">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Instagram_logo.svg" class="logo">
+      <input type="text" id="logUser" placeholder="Nome de usuário">
+      <input type="password" id="logPass" placeholder="Senha">
+      <button id="loginBtn">Entrar</button>
+      <p>Não tem uma conta? <span class="link" id="goRegister">Cadastre-se</span></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

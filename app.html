@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>InstaChat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h2>InstaChat</h2>
+    <input type="text" id="search" placeholder="🔍 Buscar amigos...">
+    <nav>
+      <button id="feedBtn">🏠</button>
+      <button id="chatBtn">💬</button>
+      <button id="profileBtn">👤</button>
+    </nav>
+  </header>
+
+  <main id="feed">
+    <div class="story-upload">
+      <input type="file" id="storyFile" accept="image/*,video/*">
+      <button id="postStory">Postar Story</button>
+    </div>
+
+    <div class="post-upload">
+      <input type="file" id="postFile" accept="image/*,video/*">
+      <textarea id="postCaption" placeholder="Escreva uma legenda..."></textarea>
+      <button id="postBtn">Publicar</button>
+    </div>
+
+    <div class="stories"><h3>Stories</h3><div id="storyList"></div></div>
+    <div class="posts"><h3>Feed</h3><div id="postList"></div></div>
+  </main>
+
+  <main id="chat" class="hidden">
+    <aside class="chat-sidebar">
+      <ul id="chatUsers">
+        <li class="chat-item">ana</li>
+        <li class="chat-item">joao</li>
+        <li class="chat-item">maria</li>
+      </ul>
+    </aside>
+    <section class="chat-area">
+      <div id="chatHeader">Selecione uma conversa</div>
+      <div id="chatMessages"></div>
+      <div class="chat-input">
+        <input type="text" id="chatInput" placeholder="Mensagem...">
+        <button id="chatSend">Enviar</button>
+      </div>
+    </section>
+  </main>
+
+  <main id="profile" class="hidden">
+    <div class="profile-info">
+      <img id="profilePic" src="https://via.placeholder.com/100" alt="Foto de perfil">
+      <input type="file" id="changePic" accept="image/*">
+      <h2 id="profileName"></h2>
+      <textarea id="profileBio" placeholder="Escreva sua biografia..."></textarea>
+      <button id="saveBio">Salvar</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
